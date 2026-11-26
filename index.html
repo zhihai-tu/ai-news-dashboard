@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 资讯 TOP10 可视化看板 · 飞书多维表</title>
+<meta name="description" content="以飞书多维表为后端数据库的 AI 资讯可视化看板，只读展示，刷新即同步最新数据。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <h1>AI 资讯 TOP10 · 可视化看板</h1>
+      <div class="sub">数据源：飞书多维表「今日AI资讯TOP10」&nbsp;·&nbsp;只读展示页&nbsp;·&nbsp;修改多维表后刷新本页即可同步</div>
+    </div>
+    <div class="head-right">
+      <span class="pill"><span class="dot" id="statusDot"></span><span id="statusText">正在加载…</span></span>
+      <button class="primary" id="refreshBtn">刷新数据</button>
+    </div>
+  </header>
+
+  <div class="alert" id="alert">
+    <div class="ico">⚠️</div>
+    <div>
+      <h3 id="alertTitle">出错了</h3>
+      <p id="alertMsg"></p>
+      <p><a id="alertLink" href="#" target="_blank" rel="noopener" style="display:none">前往飞书开放平台处理 →</a></p>
+    </div>
+  </div>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="charts">
+    <div class="card">
+      <h2>分类分布 <span>点击图例筛选</span></h2>
+      <div class="donut-wrap">
+        <div class="donut" id="donut"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>热门标签 TOP 10 <span>点击条形筛选</span></h2>
+      <div class="bars" id="tagBars"></div>
+    </div>
+    <div class="card">
+      <h2>发布节奏 <span>按自然日统计</span></h2>
+      <div class="vbars" id="dayBars"></div>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <div class="search">
+      <input id="search" type="search" placeholder="搜索标题 / 摘要 / 关键性分析…" autocomplete="off">
+    </div>
+    <div class="chips" id="catChips"></div>
+    <div class="chips" id="tagChips"></div>
+    <span class="reset" id="reset">清空筛选</span>
+  </section>
+
+  <div class="row" style="margin:0 2px 12px">
+    <span style="color:var(--muted);font-size:12.5px" id="resultCount">—</span>
+  </div>
+
+  <section class="grid" id="grid"></section>
+
+  <footer>
+    <span>飞书多维表 → EdgeOne Pages 云函数（只读代理）→ 本页展示</span>
+    <span>本页不提供任何数据写入能力</span>
+  </footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
