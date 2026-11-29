@@ -1,10 +1,10 @@
 {
   "ok": true,
   "source": "static",
-  "total": 85,
-  "count": 85,
-  "updatedAt": "2026-11-26T12:37:00.000Z",
-  "fetchedAt": "2026-11-26T13:31:19.513Z",
+  "total": 90,
+  "count": 90,
+  "updatedAt": "2026-11-29T12:33:00.000Z",
+  "fetchedAt": "2026-11-29T12:35:05.308Z",
   "items": [
     {
       "recordId": "reczz28eJCOpBhwF",
@@ -56,6 +56,22 @@
       "updatedAt": "2026-11-26T12:37:00.000Z"
     },
     {
+      "recordId": "reczz28fUjv3uXYn",
+      "title": "Anthropic 平台工程负责人 Katelyn Lesse 谈 2026 年如何用 Claude 构建软件",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "summary": "Pragmatic Engineer 发布对 Anthropic 平台工程负责人 Katelyn Lesse 的播客访谈，她团队负责 Claude API 及 Claude Code 和 Claude Desktop 的基础设施。",
+      "analysis": "Anthropic 平台工程负责人复盘自家用 Claude 构建软件的一线经验，是头部 AI 公司「吃自己狗粮」的罕见样本，比厂商营销材料可信得多。对卡中心的参考：一是其基础设施团队保持精简却支撑 API 与多端产品，印证「智能体编排人才密度高于人数」的组织判断；二是访谈中关于工程流程与守门环节的实践，可直接对照我们的产研流程改造与代码质量门禁设计；三是可将此类一手实践整理进 Skill 化封装储备，作为团队培训与智能体工作流的参考模板。",
+      "category": "开发实践",
+      "tags": [
+        "开发者工具",
+        "生产力",
+        "智能体",
+        "企业服务"
+      ],
+      "publishedAt": "2026-11-25T17:31:00.000Z",
+      "updatedAt": "2026-11-29T12:33:00.000Z"
+    },
+    {
       "recordId": "reczz28eJCOpBLt6",
       "title": "上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法",
       "url": "https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph",
@@ -87,6 +103,72 @@
       ],
       "publishedAt": "2026-11-25T09:00:00.000Z",
       "updatedAt": "2026-11-26T12:37:00.000Z"
+    },
+    {
+      "recordId": "reczz28fUjv3uirL",
+      "title": "MIT 与 Microsoft 论文：GitHub Copilot 使初级软件工程师招聘下降约 40%",
+      "url": "https://x.com/rohanpaul_ai/status/2125461932111229203",
+      "summary": "MIT 和 Microsoft 的新论文《AI-Assisted Programming and Labor Demand》利用 5,414 家跨国公司（覆盖 38% 美国程序员）的 GitHub 合同审查时点构造自然实验，估计 Copilot 采用对劳动力需求的影响。",
+      "analysis": "基于 5414 家公司、覆盖 38% 美国程序员的自然实验，首次给出 AI 编码工具压低初级岗位需求的量化证据，比零散的行业传闻更有说服力。对卡中心的意义：一是智能技术应用室的编制策略应从「扩招初级开发」转向「少而精的智能体编排人才」，初级人力缺口用 AI 补；二是产研流程里需求拆解与验收守门人的价值上升，返工率治理要靠人的判断力而非人力堆叠；三是可引用该数据向总行说明 AI 提效不是口号，而是已改变行业用人结构的既成事实。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "生产力",
+        "开发者平台",
+        "企业服务"
+      ],
+      "publishedAt": "2026-11-25T05:29:00.000Z",
+      "updatedAt": "2026-11-29T12:33:00.000Z"
+    },
+    {
+      "recordId": "reczz28fUjv3ss1k",
+      "title": "Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10",
+      "url": "https://mp.weixin.qq.com/s/JkZM9s6tC_Wz5MKeYcccxw",
+      "summary": "Sand.ai 凌晨发布 480B 全模态视频模型 MAGI-2，作者实测后认为其质量达到 Seedance 2.3 左右水准，1080P 下每秒 0.5 元、价格约为 Seedance 2.5 的 1/10。",
+      "analysis": "480B 全模态视频模型把 Seedance 2.3 级画质的价格打到十分之一，视频生成正式进入成本敏感的量产区间。对卡中心的启示：一是活动营销物料中短视频素材的自研成本大幅下降，活动物料生成工具可考虑接入国产视频模型，替代外包拍摄与剪辑预算；二是国产模型在多模态能力上已逼近头部水准，在数据不出域的合规前提下有了更多可选方案；三是向总行汇报时可引用「性能接近、成本一折」的对比，论证国产模型选型的降本价值，而非单纯追求最强模型。",
+      "category": "模型发布",
+      "tags": [
+        "多模态",
+        "模型能力",
+        "定价与成本",
+        "国产生态",
+        "推理成本"
+      ],
+      "publishedAt": "2026-11-24T23:56:00.000Z",
+      "updatedAt": "2026-11-29T12:33:00.000Z"
+    },
+    {
+      "recordId": "reczz28fUjv3tdjI",
+      "title": "Amazon 报告黑客用开源框架 Cairn 驱动 AI 智能体在约 11 分钟内自主发现并利用 0-day",
+      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "summary": "Amazon 威胁情报报告称，黑客在开源 AI 渗透测试框架 Cairn 上运行的 AI 智能体，仅凭一句「获取 shell 权限」的指令，就自主发现并利用了一个开源医学影像 AI 应用中未修补的路径遍历 0-day，从映射 API 到任意写文件仅用约 11 分钟，随后写入 Python 反向 shell payload 并以 root 权限获得控制。",
+      "analysis": "AI 智能体已能把从侦察到 root 控制的完整入侵链压缩到 11 分钟，意味着传统按天计的漏洞响应时效彻底失效。对卡中心的启示有三层：一是第三方 AI 应用采购评估必须新增「智能体驱动攻击」场景，渗透测试周期要按小时而非按月排期；二是行内智能体权限须默认最小化并做密钥隔离，防止一句自然语言指令被滥用为横向移动入口；三是向总行汇报安全投入时，可将该案例作为「攻击自动化倒逼防御自动化」的核心论据，支撑安全智能体预算的必要性。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "漏洞利用",
+        "智能体",
+        "恶意软件"
+      ],
+      "publishedAt": "2026-11-24T12:30:00.000Z",
+      "updatedAt": "2026-11-29T12:33:00.000Z"
+    },
+    {
+      "recordId": "reczz28fUjv3sFOk",
+      "title": "Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新",
+      "url": "https://claude.com/blog/skills-over-mcp-tasks-and-more",
+      "summary": "Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。",
+      "analysis": "Skills over MCP 让 MCP 服务器能随工具发布技能、按需加载以压缩上下文占用，正是我们 Skill 化封装储备要对齐的主流方向。对卡中心有三点价值：一是活动物料生成工具与智能应用可参考「工具+技能」的发布形态，把领域经验沉淀为可复用的技能包；二是按需加载能显著降低订阅制 AI 工具的 Token 消耗，缓解用量红线压力；三是 Tasks 与 Elicitation 补齐定时任务与澄清交互，与产研流程中需求细节不清晰的痛点天然匹配，值得试点。",
+      "category": "产品发布",
+      "tags": [
+        "开发者平台",
+        "工具调用",
+        "智能体",
+        "长上下文",
+        "生态合作"
+      ],
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "updatedAt": "2026-11-29T12:33:00.000Z"
     },
     {
       "recordId": "reczz28ccrO6r1sa",
