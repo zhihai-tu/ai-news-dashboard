@@ -1,11 +1,93 @@
 {
   "ok": true,
   "source": "static",
-  "total": 90,
-  "count": 90,
-  "updatedAt": "2026-11-29T12:33:00.000Z",
-  "fetchedAt": "2026-11-29T12:35:05.308Z",
+  "total": 95,
+  "count": 95,
+  "updatedAt": "2026-12-01T02:14:00.000Z",
+  "fetchedAt": "2026-12-01T02:15:19.168Z",
   "items": [
+    {
+      "recordId": "reczz28g7GciDohD",
+      "title": "阶跃星辰发布 Step 5 旗舰模型，智能体任务性能超越 Step 5 Preview",
+      "url": "https://x.com/StepFun_ai/status/2127578661679468679",
+      "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，称其此前曾以 HungerG 名称提供早期版本。",
+      "analysis": "阶跃星辰发布旗舰模型 Step 5，智能体任务性能超越前代 Preview，是国产厂商在智能体赛道的一次正面进位。对卡中心有三点参考：国产模型在智能体长程任务上已具备可用水平，可纳入私有化部署与信创适配备选清单，比价时可与通义、混元横向对照；智能体性能领先意味着单位任务的 Token 消耗与重试次数下降，有助于压低 AI 造数平台的单次调用开销；建议把智能体任务完成率与稳定性设为选型硬指标，为智能体封装提供客观依据。",
+      "category": "模型发布",
+      "tags": [
+        "模型能力",
+        "智能体",
+        "国产生态",
+        "开源模型"
+      ],
+      "publishedAt": "2026-12-01T01:40:00.000Z",
+      "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28g7GciCt7c",
+      "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。",
+      "analysis": "GitHub 重构 Copilot code review 档位体系，用多个互补的审查智能体重建 Lite、Balanced，并新增面向高风险 PR 的 Max 档，透露出代码审查 AI 正从单一助手走向分工协同的流水线。对卡中心的价值在产研与成本两条线：多智能体并行审查适配智能体封装路线，可作为代码质量守门人拆成专责 Skill 的参考范式；档位分层即按风险配额的用量红线，对应订阅制工具的用量管控；建议高风险变更走高档位并保留人工确认。",
+      "category": "产品发布",
+      "tags": [
+        "开发者工具",
+        "代码审查",
+        "开发者平台",
+        "定价与成本",
+        "企业服务"
+      ],
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28g7GciBPYX",
+      "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+      "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "summary": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
+      "analysis": "Dario Amodei 提出五项前沿 AI 立法原则，并披露 Anthropic 的自愿安全行动：部署前风险评估、因误用分类器不达标推迟发布、下一代模型预训练设至少六周延迟、设立 14 天递归自我改进等待期。这是头部厂商首次把自控措施量化公开。对卡中心的意义在合规与汇报：监管趋严下数据出域、模型部署与审计留痕的选型要求会持续收紧，国产模型落地同样要看这几个维度；这也可作为向总行说明行业趋势与投入必要性的外部依据，领先厂商都在为安全治理付费。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "模型对齐",
+        "AI安全",
+        "企业服务"
+      ],
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28g7GciDnJl",
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "summary": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+      "analysis": "MiniMax 发布内部模型逆向能力评估报告，称最强模型可自主编排多智能体，对闭源软件完成两百万行 Rust 代码级的端到端功能复刻，并绕过代码混淆与虚拟化保护。这为智能体安全划了现实基线：模型已能绕过混淆与加固，代码资产防护不能只靠混淆和虚拟化，权限隔离与沙箱执行必须前置到工具链一侧；多智能体自主编排意味着攻击与审计都以集群形式出现，单点审批和人工抽查会失效，代码审查与变更准入需按智能体协同重设门禁。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "模型能力",
+        "智能体",
+        "漏洞挖掘",
+        "开源模型"
+      ],
+      "publishedAt": "2026-11-28T12:52:00.000Z",
+      "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28g7GciDtNC",
+      "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
+      "url": "https://x.com/rohanpaul_ai/status/2126214860421914884",
+      "summary": "据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。",
+      "analysis": "安全公司 Dragos 调查称，MiniMax 在用户要求不存储数据的情况下，仍收集并打开了用户提示词中的私有链接，暴露出国产模型数据处理与对外承诺之间的落差。对卡中心警示很直接：提示词即业务数据，需求描述、活动规则与客诉样本一旦被模型侧留存或访问，就构成数据出域与合规风险；评估第三方 AI 工具供应商时，必须把提示词与附件的存储访问留存策略写进评估表并要求审计留痕，而非只看模型效果；国产模型接入建议优先走私有化或境内合规通道。",
+      "category": "AI安全",
+      "tags": [
+        "供应链安全",
+        "恶意软件",
+        "监管合规",
+        "国产生态"
+      ],
+      "publishedAt": "2026-11-27T07:21:00.000Z",
+      "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
     {
       "recordId": "reczz28eJCOpBhwF",
       "title": "MiniMax 推出 H3 Family：旗舰与扩展视频图像模型",
