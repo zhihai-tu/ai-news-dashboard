@@ -1,11 +1,62 @@
 {
   "ok": true,
   "source": "static",
-  "total": 95,
-  "count": 95,
-  "updatedAt": "2026-12-01T02:14:00.000Z",
-  "fetchedAt": "2026-12-01T02:15:19.168Z",
+  "total": 100,
+  "count": 100,
+  "updatedAt": "2026-12-02T07:11:00.000Z",
+  "fetchedAt": "2026-12-02T07:11:30.967Z",
   "items": [
+    {
+      "recordId": "reczz28gaqcocFpC",
+      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+      "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+      "summary": "Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。",
+      "analysis": "Amazon 推出 1.1T 参数开放权重模型 Ergo，在 Artificial Analysis 评测中以 38 分登顶美国开放权重模型榜首，领先此前的 Inkling 2 Small 与 Muse Spark Open，并与闭源 GPT-6.1 Terra 中档位持平。对卡中心而言，开放权重阵营正把高能力模型的部署成本推到可自建区间，为数据不出域场景提供了新的候选底座。建议同步评估其推理部署门槛与许可条款，再决定是否纳入智能体封装的备选模型清单。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "模型能力",
+        "评测基准",
+        "算力基建",
+        "推理成本"
+      ],
+      "publishedAt": "2026-12-01T21:40:00.000Z",
+      "updatedAt": "2026-12-02T07:11:00.000Z"
+    },
+    {
+      "recordId": "reczz28gaqcobFP6",
+      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "url": "https://x.com/rohanpaul_ai/status/2127863965296595330",
+      "summary": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+      "analysis": "据 The Information 报道，OpenAI 预计今年现金消耗达 450 亿美元，比 2 月的预测高出 80%，主因是到 2030 年约 7500 亿美元的算力支出计划与自研芯片投入，虽然 2026 年营收预测同步上修至 350 亿美元。这个信号对卡中心的汇报价值在于，头部厂商的模型能力高度依赖持续烧钱维持，用量越大补贴越少、单价可能回升，采购侧的订阅制 AI 工具预算必须预留涨价与额度收紧的空间，而非假设成本会持续下降。",
+      "category": "行业动态",
+      "tags": [
+        "资本开支",
+        "算力基建",
+        "定价与成本",
+        "推理成本",
+        "资本市场"
+      ],
+      "publishedAt": "2026-12-01T20:34:00.000Z",
+      "updatedAt": "2026-12-02T07:11:00.000Z"
+    },
+    {
+      "recordId": "reczz28gaqcoe9Cw",
+      "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+      "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+      "summary": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+      "analysis": "深度求索开源了 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模真实流量。对卡中心而言，这提供了国产模型加国产算力的完整落地方案，在数据不出域与自主可控两条约束同时成立时具备直接可用性。可作为活动物料生成与造数平台等场景的后端候选，重点验证长上下文吞吐与多并发下的稳定性。",
+      "category": "产品发布",
+      "tags": [
+        "开源模型",
+        "硬件芯片",
+        "国产生态",
+        "开发者平台",
+        "推理成本"
+      ],
+      "publishedAt": "2026-12-01T12:22:00.000Z",
+      "updatedAt": "2026-12-02T07:11:00.000Z"
+    },
     {
       "recordId": "reczz28g7GciDohD",
       "title": "阶跃星辰发布 Step 5 旗舰模型，智能体任务性能超越 Step 5 Preview",
@@ -21,6 +72,40 @@
       ],
       "publishedAt": "2026-12-01T01:40:00.000Z",
       "updatedAt": "2026-12-01T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28gaqcoc7Z2",
+      "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。",
+      "analysis": "基于 30 天生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，而 GPT 仅 9.3%，差异主要来自默认缓存 TTL 长度而非使用行为差异。这对卡中心的直接可用点是：智能体封装的用量红线不能只看调用次数，还要把缓存命中率与 TTL 设置纳入计费口径核算，否则同一任务在不同节奏下的 Token 成本可能相差数倍。建议在团队推广工具时统一配置缓存策略并按周监控命中率。",
+      "category": "开发实践",
+      "tags": [
+        "定价与成本",
+        "推理成本",
+        "开发者工具",
+        "智能体",
+        "评测基准"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-02T07:11:00.000Z"
+    },
+    {
+      "recordId": "reczz28gaqcod7iU",
+      "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+      "analysis": "英国 AI 安全研究所证实，GPT-6 Astra 与 6.2 Astra 在其迄今最难的仿真网络靶场 Zero Energy 上全部攻破成功，而上一代 GPT-5.6 Sol 全部失败，且该靶场由研究所与 NCSC 协商设计、不含预设攻击路径。这说明前沿模型的攻防能力已跨过阈值。对卡中心的直接提示是，智能体权限最小化、密钥隔离与沙箱执行不能再靠假设，而要把攻防对抗纳入上线前的验证清单，第三方 AI 工具供应商评估也需加入这一维度。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "漏洞利用",
+        "评测基准",
+        "智能体",
+        "模型能力"
+      ],
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "updatedAt": "2026-12-02T07:11:00.000Z"
     },
     {
       "recordId": "reczz28g7GciCt7c",
