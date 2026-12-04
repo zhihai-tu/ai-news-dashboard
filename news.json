@@ -1,11 +1,93 @@
 {
   "ok": true,
   "source": "static",
-  "total": 100,
-  "count": 100,
-  "updatedAt": "2026-12-02T07:11:00.000Z",
-  "fetchedAt": "2026-12-02T07:11:30.967Z",
+  "total": 105,
+  "count": 105,
+  "updatedAt": "2026-12-04T14:20:00.000Z",
+  "fetchedAt": "2026-12-04T14:20:58.682Z",
   "items": [
+    {
+      "recordId": "reczz28hVEXzjqTp",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "analysis": "Qwen4-35B-A3B 为原生多模态 MoE，约 35B 主参数、每 token 激活 3.8B，配 1M 上下文与 Apache-2.0 许可。对卡中心有两层意义：低激活量让自建推理的算力显存成本低于同等能力的稠密模型，可对冲 API 按量计费随用量上涨的压力，适合承接规则化判断、话术生成等高频场景；1M 上下文可直接承载征信政策等长文档，减少切分召回损耗。宽松许可也降低了国产模型数据不出域的合规评估成本，建议先在非涉客的测试用例生成环节试点。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "MoE架构",
+        "长上下文",
+        "多模态",
+        "国产生态"
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28hVEXzjv3j",
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "url": "https://www.ithome.com/1/036/607.htm",
+      "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。",
+      "analysis": "国内首例 AI 服务提供者因生成淫秽内容获刑的判例，罪名由制作淫秽物品牟利改为制作、传播淫秽物品牟利，等于明确改写系统提示词突破模型道德限制可作为定罪依据，涉案应用注册 11.6 万人、充值 363 万元。对卡中心的意义是合规责任前置：生成内容失控过去多被当作平台风控问题，判决把它明确为运营者的直接责任，接入大模型的对外产品必须把提示词越狱防护、输出内容审计与人工复核写进上线标准。它也给出量刑参照，自研或采购的对话类产品应事前做红队测试与内容分级留痕。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "模型对齐",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-03T13:04:00.000Z",
+      "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28hVEXzhc0d",
+      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。",
+      "analysis": "NSA 要求美国国家安全系统的所有者与供应商立即迁移到后量子密码，理由是前沿 AI 实验室私下披露的当代密码学发现。对卡中心有三点提示：一是密码算法迁移已从科研议题变成监管硬要求，也要提前盘点 RSA、ECC、DH 等存量算法的分布与替换成本；二是 AI 正在改变密码攻防成本结构，攻防同步提速意味着密钥管理与证书更新改造不能再拖；三是迁移会波及云厂商与供应商交付节奏，涉及数据加密与第三方接入的合同条款需补充后量子要求。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "供应链安全",
+        "监管合规",
+        "漏洞挖掘"
+      ],
+      "publishedAt": "2026-12-03T06:03:00.000Z",
+      "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28hVEXzhR9E",
+      "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
+      "url": "https://factory.com/news/migrate-post-quantum",
+      "summary": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。",
+      "analysis": "Factory 开源 migrate-post-quantum 技能，把盘点系统里 RSA、ECC、DH 的使用位置按紧迫度排序并自动提交修复 PR，做成通用智能体可加载的标准技能，价值有三点：一是示范了把安全整改从专家手工审计转成智能体可复用技能，与我们推进的 Skill 化封装方向一致，密码迁移这类模式化任务适合交给智能体跑；二是同一套格式可沉淀代码审查、漏洞排查、数据出域检查等合规动作；三是技能会真实改动代码库，必须配最小权限与人工确认。",
+      "category": "开发实践",
+      "tags": [
+        "开发者工具",
+        "开发者平台",
+        "智能体",
+        "代码审查",
+        "供应链安全"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28hVEXzhUjS",
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+      "analysis": "Dots 扩展至全球 Plus、Pro 与 Business 计划并在 Enterprise 默认开启，说明 OpenAI 正把主动式助理变成订阅体系的标配入口。对卡中心有三点参考：一是印证按人头分档订阅叠加用量封顶是主流计费口径，评估企业席位时应把每席位月费与 Token 上限拆开核算，避免被低单价掩盖峰值超支；二是助理进入员工日常链路后，调用审计与数据分级需纳入制度；三是助理触及内部文档多，采购前须回答如何满足数据不出域。",
+      "category": "产品发布",
+      "tags": [
+        "订阅策略",
+        "智能体",
+        "企业服务",
+        "消费级应用"
+      ],
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
     {
       "recordId": "reczz28gaqcocFpC",
       "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
