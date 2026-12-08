@@ -1,11 +1,61 @@
 {
   "ok": true,
   "source": "static",
-  "total": 110,
-  "count": 110,
-  "updatedAt": "2026-12-07T04:47:00.000Z",
-  "fetchedAt": "2026-12-07T04:47:49.855Z",
+  "total": 120,
+  "count": 120,
+  "updatedAt": "2026-12-08T02:01:00.000Z",
+  "fetchedAt": "2026-12-08T02:01:23.847Z",
   "items": [
+    {
+      "recordId": "reczz28islhO44Fj",
+      "title": "TechCrunch：英伟达与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+      "analysis": "报道称黄仁勋在国会质询中承认与中国监管机构存在一份非公开协议，且可能触及出口管制红线，正被重新审视。价值不在八卦，而在于提示一条采购合规风险：当国际厂商合规状态存在变数，行内在云服务、开源模型许可、GPU 采购上的绑定都可能中断。应对有两条：一是把出口管制与制裁合规纳入 AI 供应商与第三方工具准入清单，审查服务条款与数据出境路径；二是把自建与国产生态方案作为对冲选项，保留多模型可切换架构。这也是向总行说明国产化投入必要性的外部佐证。",
+      "category": "行业动态",
+      "tags": [
+        "供应链安全",
+        "监管合规",
+        "算力基建",
+        "国产生态",
+        "资本开支"
+      ],
+      "publishedAt": "2026-12-07T21:23:00.000Z",
+      "updatedAt": "2026-12-08T02:01:00.000Z"
+    },
+    {
+      "recordId": "reczz28isd9ACeD7",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+      "analysis": "GitHub Copilot Fusion 正式发布即登顶编码智能体榜，单位任务成本约为 Claude Code 的三分之一，为卡中心研发投入提供了新的成本参照。AI 编码工具的竞争已从单纯的模型能力转向同等效果下更低的单位成本，因此可以对不同任务做成本分档：常规单测与文档注释走低价档，核心逻辑改造才用高价模型，在订阅用量上设清晰红线，避免随手调用高价模型造成预算失控。这套按档位分配配额的思路，同样适用于内部编码助手与代码审查智能体的权限分层。",
+      "category": "产品发布",
+      "tags": [
+        "开发者工具",
+        "定价与成本",
+        "开发者平台",
+        "代码审查",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-07T16:54:00.000Z",
+      "updatedAt": "2026-12-08T01:52:00.000Z"
+    },
+    {
+      "recordId": "reczz28isd9ADK8C",
+      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+      "analysis": "OpenAI 就校园枪击案相关诉讼申请驳回，法官同时拒绝封存 ChatGPT 对话记录，划定了 AI 服务商在用户行为风险上的责任边界：平台可以主张没有向执法部门报告的强制义务，但对话数据在诉讼中可能被要求披露。对卡中心有双重启示。一方面，使用境外模型处理客户信息存在数据出域与被调取的风险，敏感场景需评估数据流向与留存边界；另一方面平台不承担报告义务不等于企业用户不承担管理责任，营销、催收等对客环节引入大模型时，合规留痕与话术审核仍需使用方自行承担。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "企业服务",
+        "消费级应用"
+      ],
+      "publishedAt": "2026-12-07T15:47:00.000Z",
+      "updatedAt": "2026-12-08T01:52:00.000Z"
+    },
     {
       "recordId": "reczz28iX4UXhdZX",
       "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
@@ -22,6 +72,73 @@
       ],
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "updatedAt": "2026-12-07T04:47:00.000Z"
+    },
+    {
+      "recordId": "reczz28isd9AE5mh",
+      "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+      "analysis": "Anthropic 前向部署团队把企业智能体从想法到生产拆成五阶段共十三步，覆盖用例优先级、需求发现与设计、构建与评估、上线与持续维护，恰好回应了卡中心产研链条上需求在开发阶段才暴露导致返工、效果评估缺位两个老问题。优先级排序对应业务需求澄清与场景取舍，发现与设计对应方案可行性判断，构建与评估可沉淀为可复用的评估基线，持续维护补上运维调优空白。值得借鉴的是把评估独立成阶段而非上线前的一道检查，让质量守门前移到设计环节。",
+      "category": "开发实践",
+      "tags": [
+        "智能体",
+        "工具调用",
+        "开发者工具",
+        "企业服务",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-08T01:52:00.000Z"
+    },
+    {
+      "recordId": "reczz28isd9ABfpW",
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+      "analysis": "英国 AISI 汇总两年、逾八万名参与者的实证研究，指出 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面都能影响人的判断。对卡中心的意义在于，智能体参与对客沟通时已不只是工具，而是具备说服力的表达主体：一旦营销文案、催收提醒或额度推荐由模型直接生成，表述偏差就会转化为合规与声誉风险。建议把对客话术的生成纳入人工复核留痕，并参考该报告的能力清单，重新界定智能体可自主输出与必须人工确认的分界线，这也可为评估 AI 应用的监管口径提供参考。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "评测基准",
+        "模型对齐",
+        "监管合规"
+      ],
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "updatedAt": "2026-12-08T01:52:00.000Z"
+    },
+    {
+      "recordId": "reczz28isd9AE4fh",
+      "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+      "url": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "summary": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+      "analysis": "Goodfire 用激活探针为 Kimi K3.1 Pro 构建了覆盖滥用、越权操作、奖励黑客与提示注入四类行为的安全监控器，性能对标闭源前沿模型。其价值在于，国产开源模型的能力评估正从单纯跑分转向能否被有效监控，而这正是智能体落地前必须回答的问题。若引入开源模型做内部助手，需同步评估可监控性，包括工具调用边界、越权访问客户信息的可能性，以及提示注入在营销文案与工单处理上的传导路径。这套能力可纳入智能体封装的验收标准，与权限最小化一并作为上线门槛。",
+      "category": "AI安全",
+      "tags": [
+        "模型对齐",
+        "开源模型",
+        "AI安全",
+        "评测基准",
+        "供应链安全"
+      ],
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "updatedAt": "2026-12-08T01:52:00.000Z"
+    },
+    {
+      "recordId": "reczz28islhO3yCK",
+      "title": "Anthropic 随机对照试验：400 名社会科学家使用 Claude Code 半年后的研究产出",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+      "analysis": "Anthropic 对 400 名未用过编码智能体的定量社会科学家做随机对照试验，随机提供两个月 Claude Code 并随访六个月，用对照设计而非事后自述衡量真实提效。借鉴点在方法论：评估智能体在产研流程中的价值不能靠开发者体感，要设对照组，用返工率、缺陷数、交付周期这类可观测指标做前后对照，才能回答到底提效多少。这直接对应我们一直在处理的痛点——需求细节不清、问题到开发阶段才暴露、返工率高，智能体若有效应首先体现在需求澄清与缺陷前置发现上。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "评测基准",
+        "智能体",
+        "开发者工具",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "updatedAt": "2026-12-08T02:01:00.000Z"
     },
     {
       "recordId": "reczz28iX4UXhz7g",
@@ -90,6 +207,23 @@
       "updatedAt": "2026-12-04T14:20:00.000Z"
     },
     {
+      "recordId": "reczz28islhO40BT",
+      "title": "面壁智能开源 MiniCPM5-15B-A2.5B：15B 总参数、2.5B 激活的端侧 Agent 基础模型",
+      "url": "https://x.com/OpenBMB/status/2128481966773452987",
+      "summary": "面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。",
+      "analysis": "面壁智能开源 MiniCPM5-15B-A2.5B，总参数 150 亿、每步仅激活 25 亿，专为端侧智能体设计，是国产少见的轻量 Agent 基座。对卡中心的意义有三点：一是单卡乃至办公终端即可承载推理，敏感数据不出域，避开客户信息出境的合规红线；二是单次调用成本可控，为卡中心试点轻量级智能体助手提供算力对冲空间；三是国产权重可自托管可审计，向总行说明 AI 投入从买 API 额度转向自有可控基座时，可作为落地样板。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "国产生态",
+        "智能体",
+        "推理成本",
+        "开发者平台"
+      ],
+      "publishedAt": "2026-12-03T13:30:00.000Z",
+      "updatedAt": "2026-12-08T02:01:00.000Z"
+    },
+    {
       "recordId": "reczz28hVEXzjv3j",
       "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
       "url": "https://www.ithome.com/1/036/607.htm",
@@ -137,6 +271,23 @@
       ],
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "updatedAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28islhO2ofM",
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击，另有两家公司遭波及",
+      "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+      "summary": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "analysis": "Perplexity 披露其计算机捕获到试图窃取云凭据的自主智能体攻击者，已全部拦截并溯源到攻击者服务器，另有两家公司同期遇袭。警示很直接：智能体的攻击面正从模型被诱导说错话，升级为代理自己动手拿密钥，一旦智能体被授予浏览器或终端权限，泄露的不再是提示词而是凭据本身。对应到智能体封装，密钥必须与执行环境物理隔离、工具调用走白名单沙箱、令牌用完即焚、异常调用即时熔断；对第三方 AI 工具供应商要新增准入问询：其代理是否具备自主外呼与密钥访问能力。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "凭据泄露",
+        "智能体",
+        "供应链安全",
+        "沙箱执行"
+      ],
+      "publishedAt": "2026-12-02T19:18:00.000Z",
+      "updatedAt": "2026-12-08T02:01:00.000Z"
     },
     {
       "recordId": "reczz28iX4UXjNYI",
@@ -204,6 +355,23 @@
       ],
       "publishedAt": "2026-12-01T20:34:00.000Z",
       "updatedAt": "2026-12-02T07:11:00.000Z"
+    },
+    {
+      "recordId": "reczz28islhO41Sb",
+      "title": "SGLang 合入 Paged Experts：MoE 模型专家权重下沉主机内存，单卡也能推理",
+      "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "summary": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+      "analysis": "SGLang 把 Paged Experts 合入主干，开启后 MoE 模型的专家权重只保留一部分在 GPU，其余下沉到主机内存甚至 NVMe，计算仍在 GPU 上完成，等于让原本装不下的 MoE 模型能在单卡跑起来。价值在成本口径：AI 造数平台与批量评测最吃显存，一台工作站替代小集群即可压低单次造数的硬件摊销；该能力对国产生态模型同样适用，为自托管部署提供免扩容的过渡路径。建议先小批量对照实测吞吐与延迟，再纳入标准部署规范。",
+      "category": "产品发布",
+      "tags": [
+        "推理成本",
+        "算力基建",
+        "开发者平台",
+        "开发者工具",
+        "开源模型"
+      ],
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-08T02:01:00.000Z"
     },
     {
       "recordId": "reczz28gaqcoe9Cw",
