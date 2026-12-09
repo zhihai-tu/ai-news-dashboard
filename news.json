@@ -1,11 +1,93 @@
 {
   "ok": true,
   "source": "static",
-  "total": 120,
-  "count": 120,
-  "updatedAt": "2026-12-08T02:01:00.000Z",
-  "fetchedAt": "2026-12-08T02:01:23.847Z",
+  "total": 125,
+  "count": 125,
+  "updatedAt": "2026-12-09T07:40:00.000Z",
+  "fetchedAt": "2026-12-09T07:40:51.072Z",
   "items": [
+    {
+      "recordId": "reczz28jN5KXYYmt",
+      "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+      "url": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+      "summary": "MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。",
+      "analysis": "MiniMax 开源 Agent 产品 MiniMax Code，在 230 个综合任务上盲测 8 款主流 Harness，得分与最高的 Claude Code 无显著差异，单任务 Token 减少 57.1%、加权成本降 55.1%。对卡中心的价值在成本口径：造数平台与物料生成等高频场景调用量大，同等质量省一半 Token，换算到年度用量红线就是可观的预算对冲；开源权重也意味着自建推理、数据不出域的路径。建议先在非涉敏脚本环节试用，核算单位成本。",
+      "category": "产品发布",
+      "tags": [
+        "定价与成本",
+        "推理成本",
+        "开源模型",
+        "国产生态",
+        "开发者工具"
+      ],
+      "publishedAt": "2026-12-08T23:30:00.000Z",
+      "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28jN5KXYryN",
+      "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "微软总裁 Brad Smith 在华盛顿活动上警告称人类已集体失去对所创造 AI 的控制，并呼吁美国采取更大胆、具法律约束力的行动。微软同时提出五步计划，包括对最危险 AI 能力设定法律限制、对前沿模型进行政府评估、要求云服务商执行 KYC 标准、建设 AI 事件响应能力及加强国际合作。他还批评以对华竞争为由反对监管的说法，称网络攻击频率在下半年几乎翻倍。",
+      "analysis": "微软总裁 Brad Smith 警告人类已集体失去对所创造 AI 的控制，并提出五步方案：限制最危险能力、对前沿模型做政府评估、要求云服务商执行 KYC、建设 AI 事件响应能力、加强国际合作。对卡中心的价值有两点：一是 KYC 与事件响应直接对接合规部与供应商管理，说明 AI 供应商准入会从功能比选走向身份可追溯与责任划分；二是可用于向总行说明投入必要性——头部厂商已把安全从自愿承诺推上立法议程，监管窗口收紧时先行投入的机构在审计响应上更从容。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "AI安全",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-08T18:21:00.000Z",
+      "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28jN5KXYY0X",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+      "analysis": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制：可点选或用提示词隔离单个物体，把平面图拆成背景、物体、文字图层，支持透明背景与 SVG 可编辑文本。对卡中心的直接价值在活动物料环节——印刷前仍靠设计反复改稿，分层可控意味着营销物料可由业务人员自助改字换图、只把终稿交印刷厂，压下设计与返工两段成本。建议在物料工具做 A/B 实测，看中文文案渲染与分层导出的保真度。",
+      "category": "模型发布",
+      "tags": [
+        "模型能力",
+        "多模态",
+        "开发者平台",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-08T14:20:00.000Z",
+      "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28jN5KXZ4b2",
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+      "analysis": "Anthropic 开发者博客拆解拖累新版 Claude 的 harness 反模式：验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工与过小 token 预算，并在 support-desk 基准量化代价——逐次工具调用评审使单票成本上升约 89%，强制委派专家上升约 55%。这对智能体封装是直接的止损提醒：不少流程看似规范，实际靠堆叠工具调用与层层转述换可靠性。可把最小验证集、评审去冗余、token 预算分档固化为封装规范。",
+      "category": "开发实践",
+      "tags": [
+        "智能体",
+        "开发者工具",
+        "推理成本",
+        "工具调用",
+        "代码审查"
+      ],
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28jN5KXWlUf",
+      "title": "Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统",
+      "url": "https://claude.com/blog/workload-authorization-grant",
+      "summary": "Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。",
+      "analysis": "Anthropic 支持开放标准 Workload Authorization Grant，基于 OAuth 让每个 Agent 拥有可追溯的短期凭证与按权限限定的访问，无需共享 API key。对卡中心的价值直指智能体权限最小化：目前智能体应用多以一把共享密钥打通后台，工具链一多，密钥泄露即可横向访问全部系统，轮换与审计也难定位到调用方。短期可撤销凭据加按权限授权，正对应权限隔离、密钥不落盘、调用可审计三条要求，可作为智能体封装权限层的设计参照。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "供应链安全",
+        "开发者平台",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
     {
       "recordId": "reczz28islhO44Fj",
       "title": "TechCrunch：英伟达与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
