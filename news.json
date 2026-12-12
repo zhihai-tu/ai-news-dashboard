@@ -1,11 +1,27 @@
 {
   "ok": true,
   "source": "static",
-  "total": 130,
-  "count": 130,
-  "updatedAt": "2026-12-12T01:18:00.000Z",
-  "fetchedAt": "2026-12-12T01:18:46.205Z",
+  "total": 135,
+  "count": 135,
+  "updatedAt": "2026-12-12T01:39:00.000Z",
+  "fetchedAt": "2026-12-12T01:40:04.233Z",
   "items": [
+    {
+      "recordId": "reczz28kSXmmyJM5",
+      "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+      "url": "https://x.com/adocomplete/status/2131479138028392622",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用前先征询用户同意。",
+      "analysis": "Claude 把 computer use 推进到桌面应用后台运行，意味着智能体可以从等用户下一步指令转为持续看护一个长任务，这正是活动物料生成与批量造数场景最缺的能力：任务被拆成多步后自动接续，人只做关键节点确认。对产研流程的意义在于，需求落地慢的瓶颈常常不是写代码本身，而是串起十几个工具调用的人力等待。落地前提是权限最小化与沙箱执行，后台运行的智能体若持有长期密钥，一旦被注入指令即可越权，建议先在受控环境试点再逐步放开。",
+      "category": "产品发布",
+      "tags": [
+        "智能体",
+        "工具调用",
+        "开发者工具",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "updatedAt": "2026-12-12T01:39:00.000Z"
+    },
     {
       "recordId": "reczz28kSBBb3glA",
       "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
@@ -22,6 +38,23 @@
       ],
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "updatedAt": "2026-12-12T01:18:00.000Z"
+    },
+    {
+      "recordId": "reczz28kSXmmzxBr",
+      "title": "商汤开源流式音视频模型 SenseNova-Realita",
+      "url": "https://x.com/SenseTime_AI/status/2131413943986065633",
+      "summary": "商汤宣布开源流式音视频模型 SenseNova-Realita，可在视频仍在生成时通过文本提示进行导演式干预，约每 0.7 秒改变角色动作、姿态或表情。单次初始化可连续生成 24 小时以上，官方称测试中无画面漂移；基于 LightX2V，在 8×RTX 5090 上实现 768p 25.34 fps，4×RTX 5090 上实现 544p 27.77 fps。",
+      "analysis": "商汤开源 SenseNova-Realita 的意义在于把视频生成从一次性出片变成可实时干预的连续生产，这与卡中心活动物料生成工具的场景高度贴合：印刷物料改版频繁，过去每版都要整体重跑，导演式干预可显著压缩返工等待。部署口径也清晰，8 张 RTX 5090 跑 768p、4 张跑 544p，自建推理的硬件投入可以据此测算并与按调用付费对冲。作为国产开源模型，它同时满足成本可控与合规要求，适合纳入多模态生成能力的备选方案池评估。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "多模态",
+        "国产生态",
+        "硬件芯片",
+        "推理成本"
+      ],
+      "publishedAt": "2026-12-11T15:40:00.000Z",
+      "updatedAt": "2026-12-12T01:39:00.000Z"
     },
     {
       "recordId": "reczz28kSBBb4hYf",
@@ -58,6 +91,23 @@
       "updatedAt": "2026-12-12T01:18:00.000Z"
     },
     {
+      "recordId": "reczz28kSXmmxzlB",
+      "title": "Anthropic 面向防御者发布 AI 转型安全指南系列首篇",
+      "url": "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition",
+      "summary": "Anthropic 发布面向防御者的 AI 安全系列首篇，给出六条当前可执行的防御步骤，包括压缩互联网暴露面、24 小时内修补关键漏洞、启用防钓鱼认证、削减长期权限、部署 EDR 和让 Agent 读日志。",
+      "analysis": "这份指南的价值不在技术新意，而在于把防守动作量化成可执行清单，其中三条可直接搬进卡中心的智能体规范：关键漏洞 24 小时内修补，可直接设为漏洞响应时效的硬指标；削减长期权限，对应智能体账号只授予任务必需的最小权限范围；让 Agent 读日志，是把智能体行为纳入可审计轨迹，便于事后追溯是谁在什么指令下动了哪条数据。剩下三条涉及暴露面收敛、防钓鱼认证与 EDR 部署，属于企业侧供应商评估清单，可直接用于第三方 AI 工具与智能体开发框架的准入评分。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "供应链安全",
+        "恶意软件",
+        "凭据泄露",
+        "漏洞利用"
+      ],
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-12T01:39:00.000Z"
+    },
+    {
       "recordId": "reczz28kSBBb47XC",
       "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
       "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
@@ -89,6 +139,22 @@
       ],
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "updatedAt": "2026-12-12T01:18:00.000Z"
+    },
+    {
+      "recordId": "reczz28kSXmmzHSA",
+      "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "summary": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。",
+      "analysis": "美国众议院拟对开源权重模型引入 KYC 身份登记并限制发布，虽然针对美国境内，但方向会影响全球开源模型的合规预期。卡中心若计划在私有环境部署开源权重自建推理，需要提前区分两件事：模型来源与分发环节的登记要求，与境内业务系统数据不出的合规义务，二者边界不同，不能混为一谈。若国产模型继续开源且部署在境内数据中心，受影响较小，但涉及出口链路的开源组件评估会趋严。建议把这条作为向总行说明自建推理投入必要性时的监管背景材料，提示国产替代的窗口价值。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "开源模型",
+        "国产生态"
+      ],
+      "publishedAt": "2026-12-10T09:25:00.000Z",
+      "updatedAt": "2026-12-12T01:39:00.000Z"
     },
     {
       "recordId": "reczz28jN5KXYYmt",
@@ -155,6 +221,22 @@
       ],
       "publishedAt": "2026-12-08T12:00:00.000Z",
       "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28kSXmn0ZB4",
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。",
+      "analysis": "23 周内周合并 PR 从 3099 涨到 38876，翻了 12 倍，Anthropic 讲的是审查体系如何跟上代码产能，这对卡中心产研流程很有参照价值。当智能体起草代码成为常态，瓶颈会从写得快不快移到审得过来不过来，返工率高的根因也常在这里：合并速度上去后质量守门人没跟上，缺陷被推到测试甚至上线才暴露。落地有两条思路：一是按改动风险分层，智能体产出的低风险变更交给自动化检查，人工集中看核心逻辑；二是把审查规则沉淀成清单，每次提交自动对照，减少带病合入。",
+      "category": "开发实践",
+      "tags": [
+        "代码审查",
+        "开发者工具",
+        "生产力",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-12T01:39:00.000Z"
     },
     {
       "recordId": "reczz28jN5KXWlUf",
