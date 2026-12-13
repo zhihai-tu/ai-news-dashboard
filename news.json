@@ -1,11 +1,27 @@
 {
   "ok": true,
   "source": "static",
-  "total": 135,
-  "count": 135,
-  "updatedAt": "2026-12-12T01:39:00.000Z",
-  "fetchedAt": "2026-12-12T01:40:04.233Z",
+  "total": 140,
+  "count": 140,
+  "updatedAt": "2026-12-13T10:35:00.000Z",
+  "fetchedAt": "2026-12-13T10:35:27.686Z",
   "items": [
+    {
+      "recordId": "reczz28l0CKEHVni",
+      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "summary": "据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。",
+      "analysis": "《华尔街日报》数据显示，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%，公司仍瞄准 2027 上半年 IPO。头部厂商增长降速与上市预期并存，说明行业正从能力竞赛转入商业化兑现阶段。对卡中心的判断是，行业红利不会自动溢出到每个团队，AI 投入必须靠自有场景的效率数据来证明。向总行汇报时，建议把行业增速放缓、单点场景仍能提效作为投入必要性的论据组合，而不是引用行业热度作为立项理由。",
+      "category": "行业动态",
+      "tags": [
+        "资本市场",
+        "IPO上市",
+        "定价与成本",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-12T11:01:00.000Z",
+      "updatedAt": "2026-12-13T10:35:00.000Z"
+    },
     {
       "recordId": "reczz28kSXmmyJM5",
       "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
@@ -124,6 +140,22 @@
       "updatedAt": "2026-12-12T01:18:00.000Z"
     },
     {
+      "recordId": "reczz28l0CKEHFQB",
+      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+      "analysis": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型，是首个采用 Gemini Audio 命名体系的模型。转写从通用模型的附属功能升级为独立产品线，说明语音入口正成为大模型落地主战场。对卡中心而言，外呼录音与客服会话的批量转写、合规留痕是高频刚需，选型应优先考察实时延迟、多语种覆盖与准确率，而非只看通用榜单。落地前还需评估录音数据存储位置与脱敏要求，避免客户信息外流。",
+      "category": "模型发布",
+      "tags": [
+        "多模态",
+        "模型能力",
+        "开发者平台",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "updatedAt": "2026-12-13T10:35:00.000Z"
+    },
+    {
       "recordId": "reczz28kSBBb4sli",
       "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
       "url": "https://posthog.com/blog/posthog-attack-dec-2026",
@@ -155,6 +187,56 @@
       ],
       "publishedAt": "2026-12-10T09:25:00.000Z",
       "updatedAt": "2026-12-12T01:39:00.000Z"
+    },
+    {
+      "recordId": "reczz28l0CKEFdM6",
+      "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "summary": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。",
+      "analysis": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞命中 7 个，单次全量审计成本约 15 至 100 美元，同代码两次运行一致率约 90%，高于所测开源工具约 50%。这回应了产研流程中代码质量守门人该由谁承担：确定性 harness 加通用模型在成本与可重复性上已够用。卡中心可先在内部仓库试点行级漏洞扫描，作为合并前卡点。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "代码审查",
+        "漏洞挖掘",
+        "开发者工具",
+        "开发者平台"
+      ],
+      "publishedAt": "2026-12-09T20:27:00.000Z",
+      "updatedAt": "2026-12-13T10:35:00.000Z"
+    },
+    {
+      "recordId": "reczz28l0CKEGCrx",
+      "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+      "url": "https://x.com/sundarpichai/status/2130707563381694577",
+      "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
+      "analysis": "Google 宣布 Gemini agent for business 全球推出，覆盖网页、移动端、CLI 与 Workspace，模型侧动态路由 Gemini 4 全系并允许接入 Claude 与 OpenAI。值得卡中心关注的是随附治理件：管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 组成一套可复制的企业级智能体管控框架。平台化开发若走这条路，权限最小化与密钥隔离不必从零自建，评估同类产品应把这些组件列为硬指标。",
+      "category": "产品发布",
+      "tags": [
+        "智能体",
+        "企业服务",
+        "开发者平台",
+        "沙箱执行",
+        "工具调用"
+      ],
+      "publishedAt": "2026-12-09T16:54:00.000Z",
+      "updatedAt": "2026-12-13T10:35:00.000Z"
+    },
+    {
+      "recordId": "reczz28l0CKEEF58",
+      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。",
+      "analysis": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 与 Codex 单次查询典型用电 0.33 瓦时、数据中心用水中位数 0.002 毫升，3 至 7 月平均每查询用电下降 27%、用水下降 49%。这是首个同时统计两类用水的行业研究，可作为向总行说明算力投入趋势的公开依据。单次任务能耗与水耗可纳入智能体批处理成本口径，推动选型从调用单价扩展到资源账，也便于在采购与自建推理对比中引用中性基准。",
+      "category": "论文研究",
+      "tags": [
+        "算力基建",
+        "数据中心",
+        "推理成本",
+        "论文研究"
+      ],
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "updatedAt": "2026-12-13T10:35:00.000Z"
     },
     {
       "recordId": "reczz28jN5KXYYmt",
