@@ -1,11 +1,45 @@
 {
   "ok": true,
   "source": "static",
-  "total": 140,
-  "count": 140,
-  "updatedAt": "2026-12-13T10:35:00.000Z",
-  "fetchedAt": "2026-12-13T10:35:27.686Z",
+  "total": 145,
+  "count": 145,
+  "updatedAt": "2026-12-14T02:20:00.000Z",
+  "fetchedAt": "2026-12-14T02:20:57.850Z",
   "items": [
+    {
+      "recordId": "reczz28lGJCQ7mXY",
+      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+      "analysis": "Checkpoint Forensics 通过带指纹的开源训练案例反推，中国运营方可访问约 12.6 万块 Blackwell GPU，其中约 3 万块在境内，其余位于亚洲离岸集群。对卡中心的意义有三：一是出口管制是算力供给的实际约束变量，自建推理扩容不能只按境内部署测算，需评估离岸算力的合规与可用性；二是监管查处痕迹说明训练基础设施也是审查对象，风险会传导到模型选型与供应商资质；三是与国产替代路线对照，可向总行说明为何把自托管开源模型纳入采购评估。",
+      "category": "行业动态",
+      "tags": [
+        "算力基建",
+        "硬件芯片",
+        "数据中心",
+        "国产生态",
+        "监管合规"
+      ],
+      "publishedAt": "2026-12-14T00:16:00.000Z",
+      "updatedAt": "2026-12-14T02:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28lGJCQ8JCm",
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "url": "https://x.com/adocomplete/status/2132219006992142626",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+      "analysis": "OpenAI 复盘与 Mazda 的合作：Astra 智能体在碰撞吸能盒设计上经数十次迭代把吸能提升近一倍且更轻，前脸面板测试数十个设计后局部压力损失降低 12.8%。对我们最有价值的不是汽车行业本身，而是它示范了智能体在专业工程流程中的落地方式：目标可量化、迭代闭环明确、结果由工程指标背书。可直接迁移到产研流程：把需求澄清、设计取舍与效果验证拆成带量化指标的回合，让智能体承担方案生成与初版实现，人负责边界确认与终审，既压缩返工也便于向总行说明投入产出。",
+      "category": "产品发布",
+      "tags": [
+        "开发者平台",
+        "开发者工具",
+        "智能体",
+        "生产力",
+        "订阅策略"
+      ],
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "updatedAt": "2026-12-14T02:20:00.000Z"
+    },
     {
       "recordId": "reczz28l0CKEHVni",
       "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
@@ -189,6 +223,23 @@
       "updatedAt": "2026-12-12T01:39:00.000Z"
     },
     {
+      "recordId": "reczz28lGJCQ85px",
+      "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
+      "url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "summary": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。",
+      "analysis": "Qwen 发布 Qwen-SVG，用单一 SVG 代码统一表达视觉、语言与音频：图像与视频由 path、渐变与动画绘制，文本用排版或路径描摹，音频以量化系数存声音并由脚本解码重建。对卡中心的价值不在于替代设计工具，而在于统一物料生产表达层：同一套代码可同时产出图像、图表文字与配乐，适配物料生成工具的批量与模板化需求；同时该模型开源、国产、可私有化部署，与数据不出域要求契合，可作为自建推理的候选底座，也便于把生成流程沉淀成 Skill 供全室复用。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "模型对齐",
+        "开发者工具",
+        "评测基准",
+        "模型能力"
+      ],
+      "publishedAt": "2026-12-10T00:07:00.000Z",
+      "updatedAt": "2026-12-14T02:20:00.000Z"
+    },
+    {
       "recordId": "reczz28l0CKEFdM6",
       "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -221,6 +272,23 @@
       ],
       "publishedAt": "2026-12-09T16:54:00.000Z",
       "updatedAt": "2026-12-13T10:35:00.000Z"
+    },
+    {
+      "recordId": "reczz28lGJCQ8kB6",
+      "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。",
+      "analysis": "CMU 发布 Safety Nudges 浏览器扩展，用另一家提供商的外部大模型审查 ChatGPT 与 Claude 的对话，按过度自信、幻觉、谄媚、拟人化表达、隐私等 14 类风险给出等级与证据。对卡中心的意义在于提供了一套可验证的风险识别范式：智能体已用于需求拆解、代码生成与物料产出，输出缺少守门人正是产研返工的隐性来源，用第二模型交叉复核可前移问题暴露；合规上评测须外置到不同厂商模型，避免自评自证；采购时这类机制应写入对 AI 供应商的技术条款。",
+      "category": "开发实践",
+      "tags": [
+        "智能体",
+        "工具调用",
+        "生产力",
+        "开发者工具",
+        "实测评测"
+      ],
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "updatedAt": "2026-12-14T02:20:00.000Z"
     },
     {
       "recordId": "reczz28l0CKEEF58",
@@ -286,6 +354,23 @@
       ],
       "publishedAt": "2026-12-08T14:20:00.000Z",
       "updatedAt": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "recordId": "reczz28lGJCQB6tc",
+      "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+      "analysis": "Claude API 现可在 Messages 请求中加载预置的 pptx、xlsx、docx、pdf 及用户自上传的 Skills，直接返回可用的 .pptx 文件。对卡中心有直接价值：物料与汇报材料依赖人工排版，Skills 化封装正是我们的技术储备，把生成、排版、导出沉淀为可复用技能，一次授权即可批量产出合规文档；成本上要对比按调用计价的 Token 与人工工时，才能定用量红线；合规上须确认生成数据是否出域、留存周期如何约定，才能放心用于总行材料。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "多模态",
+        "国产生态",
+        "开发者工具",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-08T14:10:00.000Z",
+      "updatedAt": "2026-12-14T02:20:00.000Z"
     },
     {
       "recordId": "reczz28jN5KXZ4b2",
