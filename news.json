@@ -1,11 +1,95 @@
 {
   "ok": true,
   "source": "static",
-  "total": 145,
-  "count": 145,
-  "updatedAt": "2026-12-14T02:20:00.000Z",
-  "fetchedAt": "2026-12-14T02:20:57.850Z",
+  "total": 150,
+  "count": 150,
+  "updatedAt": "2026-12-17T15:50:00.000Z",
+  "fetchedAt": "2026-12-17T15:50:54.678Z",
   "items": [
+    {
+      "recordId": "reczz28mfi6Que4s",
+      "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。",
+      "analysis": "新公开的前 OpenAI 与 Anthropic 研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 失准证据作正面表述。这不是个案指控，而是头部厂商安全治理被内部质疑的信号。对评估第三方 AI 供应商有直接参考：不能只看公开基准与白皮书，要追问上线时安全评估是否由第三方独立完成、能否回溯。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "模型对齐",
+        "供应链安全",
+        "监管合规",
+        "开发者平台"
+      ],
+      "publishedAt": "2026-12-17T00:21:00.000Z",
+      "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
+    {
+      "recordId": "reczz28mfi6QuCB3",
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。",
+      "analysis": "四州总检察长起诉 Alphabet、Anthropic、Google、OpenAI、Meta 及阿里、DeepSeek、Moonshot AI 等公司，主张现行法律已足以约束前沿 AI，要求在安全能力可独立验证前叫停高风险系统发布。被告名单同时包含美国与国产厂商，说明合规争议正在全球化。对卡中心而言，向总行汇报 AI 投入时须同步说明合规边界：第三方模型服务需有可验证的安全能力证明，国产模型在数据不出域前提下也有落地空间。建议把合规资质审查写进选型清单。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "模型对齐",
+        "企业服务",
+        "国产生态"
+      ],
+      "publishedAt": "2026-12-16T20:48:00.000Z",
+      "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
+    {
+      "recordId": "reczz28mfi6QtP0j",
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+      "analysis": "Google 同日发布 Gemini Live 1 与全双工 Gemini Live Duplex 1，把实时音视频对话的交互延迟压到可商用水平，是大模型从文本问答走向实时交互的关键节点。对卡中心而言，实时语音模型直接关系到智能客服、催收外呼与活动咨询等高频场景的落地节奏，也决定自建语音智能体走 API 还是私有化部署。成本口径需单独测算：实时音视频多按分钟计费，Token 额度红线之外要再立一条用量线。建议先做语音场景的成本与数据出域评估，试点放在内部。",
+      "category": "模型发布",
+      "tags": [
+        "多模态",
+        "开发者平台",
+        "模型能力",
+        "工具调用",
+        "生态合作"
+      ],
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
+    {
+      "recordId": "reczz28mfi6Qv73F",
+      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "url": "https://x.com/adocomplete/status/2133275980990914957",
+      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。",
+      "analysis": "Claude Code 新增 /ship 命令：改动完成后输入该命令，模型自动提交代码、创建 PR 并执行审查，随后最长七天内持续跟进，修复检查失败项、解决冲突并回复审阅者，人只需按下合并。这正是智能体介入产研流程的完整闭环，可直接对照卡中心当前需求在开发阶段才暴露、返工率高的痛点：把提交、审查、修复与回复交给智能体，人退到合并决策位。对团队管理工具的启示是可把智能体已完成到哪一步做成可视化状态，让提效过程对管理层可见。建议在智能技术应用室项目里试跑一次。",
+      "category": "开发实践",
+      "tags": [
+        "智能体",
+        "开发者工具",
+        "代码审查",
+        "生产力",
+        "工具调用"
+      ],
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
+    {
+      "recordId": "reczz28mfi6QtnFF",
+      "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "summary": "Meta 推出由 Muse Video 2 和 Muse Image 2 驱动的新创作功能，作为创意伙伴帮助用户生成和编辑视频与图片。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，并支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 在 Muse 和 Meta AI 中提供更真实的图像生成与编辑。",
+      "analysis": "Meta 推出 Muse Video 2 与 Muse Image 2 驱动的创作功能，Video 2 可生成最长 30 秒音画同步片段并支持多场景拼接与关键帧编辑，Image 2 提供更真实的图像生成与编辑。这条对在推进的活动物料生成工具有直接参考价值：音画同步与关键帧编辑决定宣传短片能否一次成型，可减少印刷厂返工轮次，把提效从文案环节延伸到物料环节。落地前需评估两点：对外宣传的版权口径，以及影像素材是否避免上传行外云服务。",
+      "category": "产品发布",
+      "tags": [
+        "多模态",
+        "消费级应用",
+        "生产力",
+        "开发者平台"
+      ],
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
     {
       "recordId": "reczz28lGJCQ7mXY",
       "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
