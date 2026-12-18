@@ -1,11 +1,59 @@
 {
   "ok": true,
   "source": "static",
-  "total": 150,
-  "count": 150,
-  "updatedAt": "2026-12-17T15:50:00.000Z",
-  "fetchedAt": "2026-12-17T15:50:54.678Z",
+  "total": 155,
+  "count": 155,
+  "updatedAt": "2026-12-18T02:14:00.000Z",
+  "fetchedAt": "2026-12-18T02:14:51.187Z",
   "items": [
+    {
+      "recordId": "reczz28mqLF4r9iK",
+      "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
+      "url": "https://www.ithome.com/1/043/810.htm",
+      "summary": "据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。",
+      "analysis": "FTC 诉讼文件显示，谷歌曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当乖孩子，把征求家长同意比作减速带，最终以 10 亿美元和解。这是默认开启式获客在合规端被追责的典型案例，说明监管重心已从隐私条款转向产品默认行为。对卡中心而言，涉及年龄分层与批量触达的 AI 助手必须预留可审计的默认策略开关与回退路径，否则高额罚单会击穿运营收益。建议在 AI 平台化开发规范中固化默认拒绝、显式授权、一键关闭三条原则，并把默认值变更纳入发布清单。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "版权与合规",
+        "消费级应用",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-18T00:06:00.000Z",
+      "updatedAt": "2026-12-18T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28mqLF4u37c",
+      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+      "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
+      "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
+      "analysis": "文章拆解了用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，给出两段可复用 Prompt，实例化把 Blender 采样内存从 33GB 降到 2GB，并总结模块化工程与自动化性能检查等经验。这套大模型出创意、规则化脚本兜底稳定性的打法，正是活动物料生成工具应走的路线，能明显压低返工率。对多版本、多渠道并行的宣传物料场景，先糙后精与资源上限控制的思路可直接复用。建议在物料生成工具中引入采样上限与模块化模板，把渲染资源占用控制在可预期范围。",
+      "category": "开发实践",
+      "tags": [
+        "多模态",
+        "开发者工具",
+        "生产力",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-18T00:03:00.000Z",
+      "updatedAt": "2026-12-18T02:14:00.000Z"
+    },
+    {
+      "recordId": "reczz28mqLF4qmYZ",
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+      "analysis": "Mistral 发布 Mistral 5 预览版：Nano 95B 参数、7B 激活，可在单张 NVIDIA Hopper GPU 上运行；Flash 422B、24B 激活，智能指数 40.4，对标 DeepSeek、GLM、Qwen 最新版，并与 NVIDIA 合作开源。单卡可跑意味着推理成本可下探，显存门槛比万亿级模型低一个数量级。对卡中心批量跑规则校验与文案生成的场景，小模型自建与外采 API 的成本分界被重划。建议对高频低复杂度任务做自建测算。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "模型能力",
+        "推理成本",
+        "硬件芯片"
+      ],
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "updatedAt": "2026-12-18T02:14:00.000Z"
+    },
     {
       "recordId": "reczz28mfi6Que4s",
       "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
@@ -75,6 +123,22 @@
       "updatedAt": "2026-12-17T15:50:00.000Z"
     },
     {
+      "recordId": "reczz28mqLF4tRrC",
+      "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+      "analysis": "Anthropic 发布 Claude Conjectures：分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，精选数百条猜想开放成目录，供研究者查看证据并验证。这是智能体规模化产出假设、人做验收范式的落地样本，对卡中心的启发不在生物领域，而在风控与营销：大量规则化判断可交由智能体批量生成候选规则或话术变体，再由业务专家筛选验证。建议在造数与风控探索中试一次智能体提假设、专家验收的小范围试点。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "模型能力",
+        "智能体",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "updatedAt": "2026-12-18T02:14:00.000Z"
+    },
+    {
       "recordId": "reczz28mfi6QtnFF",
       "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
       "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
@@ -89,6 +153,22 @@
       ],
       "publishedAt": "2026-12-16T10:00:00.000Z",
       "updatedAt": "2026-12-17T15:50:00.000Z"
+    },
+    {
+      "recordId": "reczz28mqLF4tgJe",
+      "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "summary": "Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。",
+      "analysis": "Anthropic 披露其系统在 2026 年 9 月发现至少 12 个账号利用 Claude 支持招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。模型本身并未被攻破，属于使用场景被恶意利用，是典型滥用风险。对卡中心更现实的风险是内外部人员把行内材料喂进公网模型，替业务生成话术与素材，形成数据外泄与舆情连带。建议把用途审查纳入供应商准入与员工使用双轨清单，高敏数据强制走私有化通道，并保留调用日志备查。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "恶意软件",
+        "模型对齐",
+        "监管合规"
+      ],
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "updatedAt": "2026-12-18T02:14:00.000Z"
     },
     {
       "recordId": "reczz28lGJCQ7mXY",
