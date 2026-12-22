@@ -1,11 +1,91 @@
 {
   "ok": true,
   "source": "static",
-  "total": 165,
-  "count": 165,
-  "updatedAt": "2026-12-21T03:45:00.000Z",
-  "fetchedAt": "2026-12-21T03:46:10.002Z",
+  "total": 170,
+  "count": 170,
+  "updatedAt": "2026-12-22T08:20:00.000Z",
+  "fetchedAt": "2026-12-22T08:20:32.563Z",
   "items": [
+    {
+      "recordId": "reczz28oWhlZotjW",
+      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+      "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
+      "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+      "analysis": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强 AI 芯片，并要求中国企业通过云端租用前先取得许可。对卡中心的判断是：算力供给的不确定性上升，高端芯片采购与云端租用两条路同时被卡，大模型私有化部署与自建推理都要提前准备国产与替代方案，避免临时抱佛脚。合规侧也需跟进管制口径，评估经第三方间接租用受限算力是否越界。这条可写进向总行汇报的材料，说明国产化与多供应商策略不是保守选择，而是合规与连续性的必要投入。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "算力基建",
+        "供应链安全",
+        "国产生态"
+      ],
+      "publishedAt": "2026-12-21T22:31:00.000Z",
+      "updatedAt": "2026-12-22T08:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28oWhlZs55R",
+      "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
+      "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+      "summary": "OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。",
+      "analysis": "OpenRouter 推出 :tee 加密推理，模型名后加 :tee 即可把请求路由到在可信执行环境内运行的提供商，提供商无法读取提示词与回复，目前支持 16 个模型。对卡中心的价值在于合规：涉客与风控类提示词不必再因担心供应商窥视而绕开外部模型，同时为数据不出域提供了可验证的技术路径，而不是只靠合同承诺。建议在第三方 AI 工具供应商评估中，把是否支持加密推理、密钥隔离与日志留存列为硬性评分项，先在不影响业务连续性的场景试点，再决定推广范围与预算占比。",
+      "category": "产品发布",
+      "tags": [
+        "开发者平台",
+        "开发者工具",
+        "智能体",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "updatedAt": "2026-12-22T08:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28oWhlZpQgL",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+      "analysis": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，编码、分析与视觉空间能力增强，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。对卡中心而言：预算不变而单位产出提高，AI 造数与物料生成等场景可直接升级，无需追加订阅。但默认模型切换会抬高全员调用量，Token 计费口径与用量红线要跟上。建议按档分工：批量文档走 Sonnet，复杂分析走 Opus，并对照旧模型测算单位任务成本，防用量失控。",
+      "category": "模型发布",
+      "tags": [
+        "模型能力",
+        "定价与成本",
+        "订阅策略",
+        "评测基准"
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "updatedAt": "2026-12-22T08:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28oWhlZrW2t",
+      "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+      "analysis": "JFrog 披露 skills.sh 目录遭大规模投毒，查获 5050 个恶意 skills，其中 3778 个托管在 33 个免费 surge.sh 站点，累计约 1.01 亿次可疑安装，攻击者靠伪造安装量把投毒包推上热门榜。卡中心正在做 Skill 化封装，这条证明第三方技能目录本身已是供应链投毒入口。对应到我们：技能入库必须先验签、锁版本与来源，外来技能一律在沙箱里跑，权限按最小化切分，并向团队明确安装量排名不等于可信度。",
+      "category": "AI安全",
+      "tags": [
+        "供应链安全",
+        "恶意软件",
+        "开发者工具",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "updatedAt": "2026-12-22T08:20:00.000Z"
+    },
+    {
+      "recordId": "reczz28oWhlZqlF6",
+      "title": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "summary": "Anthropic 发布关于 AI 正在改变其 AI 研发方式的更新报告。中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位研究员的支出已达中位数的 11 倍；到 11 月下旬约一半研发工作处于 AL4 即人类管理智能体的水平，但仍无工作流达到完全自主的 AL5。",
+      "analysis": "Anthropic 发布报告称其研发方式已被 AI 改写：中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位达中位数的 11 倍，到 11 月下旬约一半研发处于人类管理智能体的 AL4 水平，但无工作流达到完全自主的 AL5。对卡中心最有价值的是这组量级参照：真实研发场景里，智能体是成本放大器而非省钱工具，预算测算要按倍数而非线性计。落地建议是按项目而非按人头分配智能体额度，设月度上限与告警，并优先在高价值环节放权。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "定价与成本",
+        "生产力",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "updatedAt": "2026-12-22T08:20:00.000Z"
+    },
     {
       "recordId": "reczz28o3UrFENju",
       "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
