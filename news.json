@@ -1,11 +1,27 @@
 {
   "ok": true,
   "source": "static",
-  "total": 190,
-  "count": 190,
-  "updatedAt": "2026-12-26T02:46:00.000Z",
-  "fetchedAt": "2026-12-26T02:46:34.185Z",
+  "total": 195,
+  "count": 195,
+  "updatedAt": "2026-12-27T10:27:00.000Z",
+  "fetchedAt": "2026-12-27T10:28:19.378Z",
   "items": [
+    {
+      "recordId": "reczz28qXYVEe80k",
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "url": "https://x.com/addyosmani/status/2137071457217786299",
+      "summary": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
+      "analysis": "Addy Osmani 提出智能体出错时应 shift left，把检查前移到最早能捕获错误的环节：漏写权限检查就让它写一个必然失败的测试并接入流水线，下次会在评审前自行修复；类型与 lint 规则比测试更早暴露问题。这为卡中心智能体封装的产研流程定了规矩——生成代码必须同步产出可自动验证的护栏，权限校验与 lint 基线要进流水线，否则返工与漏审风险仍由业务侧承担。建议在造数平台编码试点中约定改动与护栏同交付，用流水线失败率当质量指标。",
+      "category": "开发实践",
+      "tags": [
+        "开发者工具",
+        "智能体",
+        "代码审查",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-27T06:21:00.000Z",
+      "updatedAt": "2026-12-27T10:27:00.000Z"
+    },
     {
       "recordId": "reczz28q19emvyyc",
       "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
@@ -38,6 +54,22 @@
       ],
       "publishedAt": "2026-12-25T14:49:00.000Z",
       "updatedAt": "2026-12-26T02:46:00.000Z"
+    },
+    {
+      "recordId": "reczz28qXYVEettp",
+      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+      "url": "https://x.com/adocomplete/status/2136175075129012321",
+      "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+      "analysis": "Claude Code 演示 /batch 命令并行处理大型代码任务，把一次大范围改动拆成多个可并行执行的子任务。对卡中心的价值在于批量语义正对造数平台与活动物料生成的习惯：过去大批量作业靠人工分批提交，现在可交给智能体并行推进，交付周期能明显压缩。但并行会放大返工，必须先把任务拆解口径、失败重试规则与结果校验写进 Skill 封装，否则错误也会成倍扩散。建议挑一个批量数据加工任务试点，对比串行与并行的人工干预次数与上线缺陷数。",
+      "category": "产品发布",
+      "tags": [
+        "开发者工具",
+        "智能体",
+        "工具调用",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "updatedAt": "2026-12-27T10:27:00.000Z"
     },
     {
       "recordId": "reczz28pcBXT0GZl",
@@ -226,6 +258,22 @@
       "updatedAt": "2026-12-24T01:39:00.000Z"
     },
     {
+      "recordId": "reczz28qXYVEelis",
+      "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。",
+      "analysis": "Google DeepMind 发布安全监督智能体的早期评估与技术白皮书，该智能体在 Agent 执行动作前做实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御，已在 Antigravity 与 Gemini app 推出。这为卡中心提供了可参照的动作前拦截范式：自建智能体若持有长期密钥与数据库访问权，应引入等效的权限最小化与行为留痕，而不是只靠提示词约束，这套机制也可用作第三方 AI 工具供应商评估清单。建议在智能体封装试点中加一道策略校验。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "智能体",
+        "模型对齐",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-22T14:02:00.000Z",
+      "updatedAt": "2026-12-27T10:27:00.000Z"
+    },
+    {
       "recordId": "reczz28ouBqvNP7L",
       "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
@@ -309,6 +357,22 @@
       "updatedAt": "2026-12-24T01:39:00.000Z"
     },
     {
+      "recordId": "reczz28qXYVEbMP3",
+      "title": "Zyphra 发布开源音频模型 ZONOS3-Small，整合 TTS、ASR 与音频理解",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "summary": "Zyphra 发布 MoE 音频语言模型 ZONOS3-Small，总参数 61B、激活 3.9B，单一模型支持 TTS、ASR、语音翻译和音频问答等任务，以 Apache 2.0 开源。",
+      "analysis": "Zyphra 发布开源 MoE 音频语言模型 ZONOS3-Small，总参数 61B、激活 3.9B，单模型同时支持语音合成、识别、翻译与音频问答，以 Apache 2.0 许可开放权重。一套模型打通合成与识别，直接对上卡中心语音客服、智能外呼与录音质检的业务链路；开源加小激活量意味着可私有化部署，催收与客户录音不必出域，单位推理成本也可算清，是国产之外可自建的语音方案备选。建议用现有客服录音做识别准确率与合成自然度对比测试，再评估自建与外采的账。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "多模态",
+        "MoE架构",
+        "开发者平台"
+      ],
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "updatedAt": "2026-12-27T10:27:00.000Z"
+    },
+    {
       "recordId": "reczz28ouBqvOeFz",
       "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险",
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
@@ -357,6 +421,22 @@
       ],
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "updatedAt": "2026-12-26T02:46:00.000Z"
+    },
+    {
+      "recordId": "reczz28qXYVEdOeA",
+      "title": "Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万",
+      "url": "https://x.com/gdb/status/2134862377690743031",
+      "summary": "Similarweb 追踪数据显示，ChatGPT 广告主数量在八个月内增长 300 倍，从 3 月底的 602 家增至 11 月 30 日的逾 18.1 万家。9 月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家，12 月 5 日已接近 18.7 万家。Greg Brockman 转发了这组数据。",
+      "analysis": "Similarweb 数据显示，ChatGPT 广告主数量八个月内增长约 300 倍，从 3 月底 602 家增至 11 月底逾 18.1 万家，9 月单月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家。这说明 AI 已从尝鲜工具变成企业日常生产资料，且渗透最快的正是营销投放环节。对卡中心的含义是，AI 造数平台与活动物料生成工具的需求侧已经成熟，试点不必从零教育使用者。建议把营销投放条线作为首批落地场景，向总行说明采纳速度。",
+      "category": "行业动态",
+      "tags": [
+        "企业服务",
+        "消费级应用",
+        "生态合作",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-21T04:03:00.000Z",
+      "updatedAt": "2026-12-27T10:27:00.000Z"
     },
     {
       "recordId": "reczz28oWhlZs55R",
