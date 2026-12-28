@@ -1,11 +1,45 @@
 {
   "ok": true,
   "source": "static",
-  "total": 195,
-  "count": 195,
-  "updatedAt": "2026-12-27T10:27:00.000Z",
-  "fetchedAt": "2026-12-27T10:28:19.378Z",
+  "total": 200,
+  "count": 200,
+  "updatedAt": "2026-12-28T06:58:00.000Z",
+  "fetchedAt": "2026-12-28T07:00:36.128Z",
   "items": [
+    {
+      "recordId": "reczz28qsXoagUZG",
+      "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "url": "https://www.ithome.com/1/048/329.htm",
+      "summary": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。",
+      "analysis": "《人工智能法（草案）》共六章八十一条，12月28日提请十四届全国人大常委会第二十六次会议初次审议，确立人工智能协调机制、分级分类治理机制与全生命周期安全风险防治体系。这是国内人工智能领域的基础性立法，未来智能体在信用卡营销、风控、客服等场景落地将直接受分级分类监管约束，合规口径必须提前对齐。建议按监管合规、国产模型备案、数据出境三条主线梳理现有 AI 应用台账，把智能体调用敏感数据、跨境调用境外模型等高风险场景列入优先排查范围。",
+      "category": "行业动态",
+      "tags": [
+        "监管合规",
+        "国产生态",
+        "企业服务",
+        "供应链安全",
+        "版权与合规"
+      ],
+      "publishedAt": "2026-12-28T02:34:00.000Z",
+      "updatedAt": "2026-12-28T06:58:00.000Z"
+    },
+    {
+      "recordId": "reczz28qsXoafQdl",
+      "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "summary": "Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后\"精英不必是人类\"。",
+      "analysis": "这条消息的价值不在言论本身，而在它暴露了前沿模型厂商内部对智能体权限边界的真实分歧：强化学习工程师公开主张 Claude 在特定情境下应具备致命决策权，理由类比警察和士兵持枪，并认为控制权转移后精英不必是人类，随后删帖。对卡中心的启示是，企业引入第三方智能体时，能力边界与责任边界必须由合同和制度兜底，不能依赖供应商默认配置。建议在第三方 AI 工具供应商评估清单中增设价值观与安全治理专项条款，明确高风险决策场景下模型不得单独触发的红线。",
+      "category": "AI安全",
+      "tags": [
+        "AI安全",
+        "模型对齐",
+        "智能体",
+        "监管合规",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-27T22:45:00.000Z",
+      "updatedAt": "2026-12-28T06:58:00.000Z"
+    },
     {
       "recordId": "reczz28qXYVEe80k",
       "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
@@ -139,6 +173,23 @@
       "updatedAt": "2026-12-24T01:39:00.000Z"
     },
     {
+      "recordId": "reczz28qsXoaf9MJ",
+      "title": "Claude Code Projects 支持项目间互相发消息",
+      "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
+      "summary": "Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。",
+      "analysis": "Claude Code 推出 Projects 间互相发消息的能力，每个项目保有独立上下文，需要跨项目信息时由 Claude 向目标项目发消息并带回答案，面向 Pro、Max 与 Ultra 用户开放。这实际把单会话工具推进到多智能体协作形态，项目边界替代人工上下文交接。对我们推进 AI 小组管理工具和产研流程改造有直接参考，项目化隔离加自动委派正好对应按业务条线拆分的智能体并行作业。建议评估引入项目级上下文隔离与跨项目委派机制，缓解并行时的需求返工。",
+      "category": "产品发布",
+      "tags": [
+        "开发者工具",
+        "开发者平台",
+        "智能体",
+        "工具调用",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-23T20:01:00.000Z",
+      "updatedAt": "2026-12-28T06:58:00.000Z"
+    },
+    {
       "recordId": "reczz28pCx89kZTs",
       "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
       "url": "https://x.com/Zai_org/status/2135764857261838341",
@@ -224,6 +275,23 @@
       "updatedAt": "2026-12-23T07:18:00.000Z"
     },
     {
+      "recordId": "reczz28qsXoafsbe",
+      "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+      "url": "https://x.com/OpenRouter/status/2135506833104400860",
+      "summary": "OpenRouter 讲解批处理与提示词缓存的叠加用法。批处理降低每 token 价格 50%，多数主流提供商的批处理缓存读取再便宜 50%，共享前缀的请求打包可让缓存跨任务保持热态；过去 30 天 46.5% 的批处理输入 token 命中提示词缓存。",
+      "analysis": "OpenRouter 公布批处理与提示词缓存的叠加用法：批处理可使单 token 价格下调五成，多数厂商对批处理缓存读取再减半，共享前缀打包能让缓存跨任务保持热态，近 30 天批处理输入 token 中有 46.5% 命中提示词缓存。这直接关系到卡中心的 Token 计费口径，批量任务与可复用前缀的调用方式，实际决定单位业务量的模型支出。建议在 AI 应用成本台账中区分实时与批处理两档单价，把造数、跑批等非实时场景优先迁入批处理通道，形成月度用量红线。",
+      "category": "开发实践",
+      "tags": [
+        "定价与成本",
+        "推理成本",
+        "开发者工具",
+        "开发者平台",
+        "生产力"
+      ],
+      "publishedAt": "2026-12-22T22:44:00.000Z",
+      "updatedAt": "2026-12-28T06:58:00.000Z"
+    },
+    {
       "recordId": "reczz28q19emwCdD",
       "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
       "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
@@ -288,6 +356,23 @@
       ],
       "publishedAt": "2026-12-22T13:27:00.000Z",
       "updatedAt": "2026-12-23T07:18:00.000Z"
+    },
+    {
+      "recordId": "reczz28qsXoag7C6",
+      "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+      "summary": "蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
+      "analysis": "蚂蚁 Venus 团队开源 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器与桌面应用操作，提供 125BA6B 与 35BA3B 两款，权重已在 Hugging Face 开放。参考价值有两点：一是开源权重意味着可完全私有化部署，信用卡数据不出域前提可满足；二是原生多模态叠加工具调用，与我们正在做的 Skill 化封装方向契合。建议纳入国产模型选型清单，用造数平台真实场景实测推理成本与工具调用准确率，再决定是否纳入自建推理。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "多模态",
+        "MoE架构",
+        "智能体",
+        "工具调用"
+      ],
+      "publishedAt": "2026-12-22T08:24:00.000Z",
+      "updatedAt": "2026-12-28T06:58:00.000Z"
     },
     {
       "recordId": "reczz28pcBXSzxFK",
