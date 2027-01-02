@@ -1,11 +1,93 @@
 {
   "ok": true,
   "source": "static",
-  "total": 210,
-  "count": 210,
-  "updatedAt": "2026-12-31T02:26:00.000Z",
-  "fetchedAt": "2026-12-31T02:27:05.660Z",
+  "total": 215,
+  "count": 215,
+  "updatedAt": "2027-01-02T11:37:00.000Z",
+  "fetchedAt": "2027-01-02T11:37:25.576Z",
   "items": [
+    {
+      "recordId": "reczz28svwICZySn",
+      "title": "ETH Zurich 论文：AI 智能体花 $16 就能调查一个人",
+      "url": "https://x.com/rohanpaul_ai/status/2139159502389985375",
+      "summary": "ETH Zurich 的论文展示，一个 AI 智能体可搜索公开网页、公共记录和泄露数据查询服务，为指定对象生成档案，能从家族邮箱域名、Git 提交时区等线索推断住址。",
+      "analysis": "论文显示只需 16 美元，一个智能体就能检索公开网页、公共记录与泄露数据查询服务，为指定对象生成画像，甚至从家族邮箱域名、Git 提交时区推断住址。这把个人信息暴露的下限压得很低，对卡中心有两重意义：一是员工与客户信息的泄露面已从数据库泄露扩展到日常开源痕迹，权限最小化与密钥隔离必须覆盖到代码提交与社交账号，不能只守主机；二是这类低成本画像能力同样可被攻击侧使用，我方智能体封装的权限设计需要按同一标准做对抗性检验。",
+      "category": "论文研究",
+      "tags": [
+        "论文研究",
+        "智能体",
+        "推理成本",
+        "漏洞挖掘"
+      ],
+      "publishedAt": "2027-01-02T00:39:00.000Z",
+      "updatedAt": "2027-01-02T11:37:00.000Z"
+    },
+    {
+      "recordId": "reczz28svwICXgN7",
+      "title": "中国移动拟采购1.1万张阿里平头哥PPU 1.5加速卡",
+      "url": "https://www.ithome.com/1/050/796.htm",
+      "summary": "中国移动发布2027至2028年AI服务器集中采购资格预审公告，拟采购1,375台搭载平头哥PPU 1.5加速卡的服务器，对应加速卡共1.1万张，其中144GB显存版3,000卡、96GB显存版8,000卡。采购资金由中国移动自筹，资格预审申请截止时间为2027年1月11日9时。PPU 1.5即平头哥2026年5月发布的真武M890，内置144GB显存，片间互联带宽800GB/s。",
+      "analysis": "中国移动启动 2027 至 2028 年 AI 服务器集中采购，拟购 1375 台搭载平头哥 PPU 1.5 加速卡的服务器、对应 1.1 万张卡，显存分 144GB 与 96GB 两档。这个量级说明国产加速卡的规模化采购通道已打通，对卡中心的价值在于自建推理的成本对冲：若单位 token 的自建成本低于公有云按量付费，就可把敏感数据留在域内处理，也能用国产算力承接非核心批量任务。同时提示算力供给正从单一路径转向多方案，架构评审要把国产卡适配迁移成本算清。",
+      "category": "行业动态",
+      "tags": [
+        "算力基建",
+        "国产生态",
+        "硬件芯片",
+        "数据中心",
+        "资本开支"
+      ],
+      "publishedAt": "2027-01-01T09:36:00.000Z",
+      "updatedAt": "2027-01-02T11:37:00.000Z"
+    },
+    {
+      "recordId": "reczz28svwICZrYt",
+      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "summary": "两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。",
+      "analysis": "两项独立测试显示，OpenAI 的 ChatGPT 与 Codex 桌面端即使关闭模型训练与遥测，仍把 Git 仓库中未提交的改动、也包括未被 .gitignore 排除的新文件以明文上传到分析端点，单轮约 1MB，且夹带 AWS、Stripe、Postgres 等疑似凭据。这是第三方 AI 工具评估的典型红线：采购不能只看功能与价格，必须实测隐私开关的真实行为，把代码仓库、密钥文件与客户数据排除在同步范围外，并在准入清单里写死数据出域红线。",
+      "category": "AI安全",
+      "tags": [
+        "凭据泄露",
+        "AI安全",
+        "供应链安全",
+        "开发者工具"
+      ],
+      "publishedAt": "2027-01-01T09:01:00.000Z",
+      "updatedAt": "2027-01-02T11:37:00.000Z"
+    },
+    {
+      "recordId": "reczz28svwICWapU",
+      "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+      "url": "https://x.com/adocomplete/status/2138726896280191485",
+      "summary": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
+      "analysis": "Chat 与 Cowork 合并为同一会话后，Claude 会自行挑选 Gmail、Calendar、Drive 等工具，云端任务还能在合上笔记本后继续跑，本地文件与 computer use 则须留在桌面端。这对卡中心意味着智能体封装进入可落地阶段：工单查询、差错归因、监管报送这类跨系统流程交给一个会话编排，比逐个接口对接更省产研人力，也更贴近需求返工痛点。但落地前必须划定权限最小化边界，授权范围与失败回退要在设计阶段明确，避免模型越界操作核心系统。",
+      "category": "产品发布",
+      "tags": [
+        "智能体",
+        "工具调用",
+        "生产力",
+        "企业服务"
+      ],
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "updatedAt": "2027-01-02T11:37:00.000Z"
+    },
+    {
+      "recordId": "reczz28svwICWcEj",
+      "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+      "analysis": "xAI 以 beta 形式发布 Grok 5，定位工程、编程与知识工作场景，参数规模达 1.8 万亿，训练耗费 22 万块英伟达 GPU 与 11 天时间，说明前沿模型的训练门槛已抬到中小机构难以自研的高度。对卡中心的启示有两层：一是这类模型更适合按订阅或 API 用量红线采购而非自建训练，评估时须把每千 token 单价与并发峰值算清，避免为用不到的推理能力支付溢价；二是先在研发、客服、风控文案等场景做实测，确认真能压过在手模型再接入。",
+      "category": "模型发布",
+      "tags": [
+        "模型能力",
+        "算力基建",
+        "定价与成本",
+        "订阅策略",
+        "硬件芯片"
+      ],
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "updatedAt": "2027-01-02T11:37:00.000Z"
+    },
     {
       "recordId": "reczz28rzUcaL3tL",
       "title": "Anthropic 称发现并挫败多起类似入侵企图，暂未发现数据被盗",
